@@ -1,0 +1,187 @@
+{
+  "表": "levels",
+  "模式": "全量重建",
+  "运行时间": "2026-12-05 12:54:51",
+  "数据源": {
+    "提交": "a4a8be6",
+    "提交标题": "[CN UPDATE] Client:2.8.01 Data:26-11-27-15-06-12-14016618",
+    "游戏版本": "2.8.01",
+    "数据时间": "26-11-27-15-06-12-14016618"
+  },
+  "脚本": {
+    "文件": "rebuild.py",
+    "版本": 1
+  },
+  "计数": {
+    "原": 4125,
+    "新": 4142
+  },
+  "新增": [
+    "level_act3autochess_m07",
+    "level_act3autochess_m07_sub_01",
+    "level_act3autochess_m07_sub_02",
+    "level_act3autochess_m07_sub_03",
+    "level_act3autochess_m08",
+    "level_act3autochess_m08_sub_01",
+    "level_act3autochess_m08_sub_02",
+    "level_act3autochess_m08_sub_03",
+    "level_act56side_01",
+    "level_act56side_02",
+    "level_act56side_03",
+    "level_act56side_04",
+    "level_act56side_05",
+    "level_act56side_06",
+    "level_act56side_07",
+    "level_act56side_08",
+    "level_act56side_tr01"
+  ],
+  "消失": [],
+  "变化": [
+    "level_act3autochess_h07_02",
+    "level_act3autochess_h07_02_s",
+    "level_act3autochess_h07_08",
+    "level_act3autochess_h07_08_s",
+    "level_act3autochess_h07_10",
+    "level_act3autochess_h07_10_s",
+    "level_act3autochess_h07_11",
+    "level_act3autochess_h07_11_s",
+    "level_act3autochess_h08_02",
+    "level_act3autochess_h08_02_s",
+    "level_act3autochess_h08_04",
+    "level_act3autochess_h08_04_s",
+    "level_act3autochess_h08_06",
+    "level_act3autochess_h08_06_s"
+  ],
+  "复核": {
+    "行数": 4142,
+    "非空计数": {
+      "有额外路线": 1259,
+      "有分支": 1291,
+      "有预置单位": 3943,
+      "有关卡符文": 2244
+    },
+    "体积KB": {
+      "地图数据": 2559.5,
+      "路线": 11814.4,
+      "额外路线": 825.0,
+      "波次": 9981.4,
+      "分支": 958.4,
+      "预置单位": 1742.7,
+      "关卡符文": 1751.3
+    },
+    "visitEveryCheckPoint=true": 4475,
+    "源文件": {
+      "总数": 4142,
+      "obt": 2098,
+      "activities": 2044
+    },
+    "撞车": 4,
+    "撞车明细": [
+      {
+        "来源": "文件名相同",
+        "键": "level_autochess_enemy_data",
+        "保留": "levels\\activities\\act1autochess\\level_autochess_enemy_data.json",
+        "忽略": "levels\\activities\\act3autochess\\level_autochess_enemy_data.json"
+      },
+      {
+        "来源": "文件名相同",
+        "键": "level_rune_01-01",
+        "保留": "levels\\obt\\rune\\level_rune_01-01.json",
+        "忽略": "levels\\activities\\act5d1\\level_rune_01-01.json"
+      },
+      {
+        "来源": "文件名相同",
+        "键": "level_rune_01-02",
+        "保留": "levels\\obt\\rune\\level_rune_01-02.json",
+        "忽略": "levels\\activities\\act5d1\\level_rune_01-02.json"
+      },
+      {
+        "来源": "文件名相同",
+        "键": "level_rune_01-03",
+        "保留": "levels\\obt\\rune\\level_rune_01-03.json",
+        "忽略": "levels\\activities\\act5d1\\level_rune_01-03.json"
+      }
+    ],
+    "内部levelId 与文件名不一致": {
+      "数量": 15,
+      "明细": [
+        {
+          "键": "level_sandbox1_19",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_19.json"
+        },
+        {
+          "键": "level_sandbox1_24",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_24.json"
+        },
+        {
+          "键": "level_sandbox1_25",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_25.json"
+        },
+        {
+          "键": "level_sandbox1_26",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_26.json"
+        },
+        {
+          "键": "level_sandbox1_33",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_33.json"
+        },
+        {
+          "键": "level_sandbox1_58",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_58.json"
+        },
+        {
+          "键": "level_sandbox1_66",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_66.json"
+        },
+        {
+          "键": "level_sandbox1_67",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_67.json"
+        },
+        {
+          "键": "level_sandbox1_68",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\obt\\sandbox\\sandbox_1\\level_sandbox1_68.json"
+        },
+        {
+          "键": "level_sandbox_26",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\activities\\act1sandbox\\level_sandbox_26.json"
+        },
+        {
+          "键": "level_sandbox_34",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\activities\\act1sandbox\\level_sandbox_34.json"
+        },
+        {
+          "键": "level_sandbox_35",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\activities\\act1sandbox\\level_sandbox_35.json"
+        },
+        {
+          "键": "level_sandbox_36",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\activities\\act1sandbox\\level_sandbox_36.json"
+        },
+        {
+          "键": "level_sandbox_46",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\activities\\act1sandbox\\level_sandbox_46.json"
+        },
+        {
+          "键": "level_sandbox_47",
+          "内部levelId": "[dev]test/level_training",
+          "源文件": "levels\\activities\\act1sandbox\\level_sandbox_47.json"
+        }
+      ]
+    }
+  },
+  "结果": "成功"
+}
