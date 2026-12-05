@@ -61,7 +61,7 @@
 |---|---|---|---|
 | `@tauri-apps/api` | 2.11.0 | Apache-2.0 OR MIT | https://registry.npmjs.org/@tauri-apps/api/-/api-2.11.0.tgz |
 | `@tauri-apps/plugin-opener` | 2.5.4 | MIT OR Apache-2.0 | https://registry.npmjs.org/@tauri-apps/plugin-opener/-/plugin-opener-2.5.4.tgz |
-| `dompurify` | 3.4.14 | (MPL-2.0 OR Apache-2.0) | https://registry.npmjs.org/dompurify/-/dompurify-3.4.14.tgz |
+| `dompurify` | 3.5.1 | (MPL-2.0 OR Apache-2.0) | https://registry.npmjs.org/dompurify/-/dompurify-3.5.1.tgz |
 | `marked` | 18.0.7 | MIT | https://registry.npmjs.org/marked/-/marked-18.0.7.tgz |
 | `react` | 19.2.6 | MIT | https://registry.npmjs.org/react/-/react-19.2.6.tgz |
 | `react-dom` | 19.2.6 | MIT | https://registry.npmjs.org/react-dom/-/react-dom-19.2.6.tgz |
