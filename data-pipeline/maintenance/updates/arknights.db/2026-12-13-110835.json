@@ -1,0 +1,61 @@
+{
+  "脚本": {
+    "文件": "maintenance/tools/push.py",
+    "版本": 2
+  },
+  "运行时间": "2026-12-13 11:08:34",
+  "模式": "推送",
+  "应用版本": "0.1.5",
+  "数据版本": "2026.12.13",
+  "数据生成时间": "2026-12-13T03:08:33Z",
+  "数据源提交": "9aeb1e8b025ba6719a299dd915161b92a989af3e",
+  "数据源说明": "数据源 9aeb1e8；[CN UPDATE] Client:2.8.01 Data:26-12-04-09-48-45-58069949",
+  "结构版本": 1,
+  "源": "F:\\dev\\prts-terminal\\data-pipeline\\maintenance\\db\\arknights.db",
+  "目标": "F:\\dev\\prts-terminal\\src-tauri\\resources\\arknights.db",
+  "大小MB": 51.13,
+  "SHA-256": "8BF2A5B45225C10147FE6D63A7B0FAED8173EC3FA3F4F91A15F02E3DC813B76E",
+  "行数": {
+    "enemies": 2522,
+    "enemy_name_map": 16,
+    "levels": 4150,
+    "meta": 1,
+    "operators": 473,
+    "rogue_1_entries": 352,
+    "rogue_2_entries": 369,
+    "rogue_3_entries": 433,
+    "rogue_4_entries": 504,
+    "rogue_5_entries": 574,
+    "rogue_6_entries": 433,
+    "stages": 5014,
+    "tokens": 77,
+    "traps": 898
+  },
+  "源行数": {
+    "enemies": 2522,
+    "enemy_name_map": 16,
+    "levels": 4150,
+    "operators": 473,
+    "rogue_1_entries": 352,
+    "rogue_2_entries": 369,
+    "rogue_3_entries": 433,
+    "rogue_4_entries": 504,
+    "rogue_5_entries": 574,
+    "rogue_6_entries": 433,
+    "stages": 5014,
+    "tokens": 77,
+    "traps": 898
+  },
+  "行数不一致": [
+    "stages",
+    "levels"
+  ],
+  "data-contract": {
+    "status": "pending",
+    "passed": 0,
+    "ignored": 0,
+    "checkedAt": null,
+    "note": null
+  },
+  "结果": "成功"
+}
